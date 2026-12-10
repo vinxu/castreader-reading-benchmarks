@@ -1,0 +1,43 @@
+COURSE READING AND TUTORIAL REVIEW WORKSHEET
+An original CastReader template. You may copy, edit and share this template.
+Guide: https://castreader.com/text-to-speech-for-students#tutorial-revision
+
+Course website and lesson title:
+Source title and URL:
+Exact section heading or anchor:
+Date and course/module:
+What I need to understand or do:
+
+BEFORE LISTENING
+My question:
+What I currently think the answer is:
+
+AFTER READING / EXPLAIN / TRANSLATION / OVERVIEW
+Action and client I used:
+My answer from memory (hide the tool and original first):
+One concrete example or counterexample:
+
+CHECK AGAINST THE ORIGINAL
+Supporting passage or example location:
+What I got wrong or left out:
+Corrected answer:
+Code / equation / diagram I still need to check visually:
+What I verified by running or working through it myself:
+Unresolved question for the course instructor or another source:
+
+NEXT REVIEW
+Next review date (choose it yourself):
+Question to answer without looking:
+Result and correction:
+
+Course example: in Harvard CS50 Lecture 1, find Source Code and distinguish
+source code, machine code and a compiler. Check the diagram and prose.
+https://cs50.harvard.edu/x/notes/1/
+
+Additional tutorial task: in MDN's JavaScript Functions guide, explain the difference
+between defining and calling a function. Distinguish parameters, arguments
+and the returned value, then check the original example.
+https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Functions
+
+This is a manual worksheet, not an auto-generated quiz, a grade prediction,
+or evidence of learning gains. Follow your course's access and exam rules.

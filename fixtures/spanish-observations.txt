@@ -1,0 +1,22 @@
+Spanish observations: original CastReader reading sample
+
+Original fictional text created by CastReader, not an extract from a published book. You may copy, share and adapt this sample with attribution to CastReader.
+
+Chapter 1
+Cada mañana, Lucía observa el jardín desde la ventana. Hoy las hojas están mojadas, pero no ha visto llover. Anota lo que observa y separa sus observaciones de sus suposiciones.
+
+Chapter 2
+Por la tarde, su hermano explica que regó las plantas antes del amanecer. Lucía conserva su primera nota y añade la nueva información. Una explicación puede cambiar sin que cambie la observación original.
+
+Try the EPUB at https://castreader.com/upload
+Steps and observed result: https://castreader.com/integrations#translation-listening-check
+
+Open the Web Reader below and choose the downloaded EPUB. Confirm both chapters appear. This example has four parts: two headings and two body paragraphs.
+Choose Translate, set English as the target, and use Next translation part to reach the first body paragraph (part 2 of 4). Choose Translate for that passage.
+Compare the Spanish and English side by side. Wet leaves are an observation; rain is not established. A useful translation should preserve that difference.
+Choose Read translation and an available English device voice. Use Stop reading to stop and Read translation to start again. Device voices need no sign-in; available names depend on your device.
+Choose Restore original. Check that both Spanish chapters remain available. Move to another passage when ready; this is not a translated-book download.
+
+Checked November 26, 2026 in the desktop Web Reader, signed out: both chapters imported, the English passage appeared beside its source, Read translation entered the playing state with the Samantha device voice, and stopping, restarting and restoring the original worked. The check observed the playback controls; it was not an audio-quality comparison. Your translation wording and available voices may differ.
+
+The original EPUB is parsed locally; the selected passage is sent to an online translation service. Signed-out translation allows 3,000 source characters per UTC day on this browser, separate from free device-voice listening. AI voices require sign-in and their own allowance. This checks one short passage, not continuous whole-book translation, a translated EPUB export, mobile playback or DRM-protected files.
