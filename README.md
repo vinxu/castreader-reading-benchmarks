@@ -14,10 +14,12 @@ All test documents in [`fixtures/`](./fixtures/) are original short works author
 | [`fixtures/spanish-observations.epub`](./fixtures/spanish-observations.epub) | DRM-free EPUB (2 chapters) | Spanish → English passage translation, side-by-side read-aloud, and Restore Original check |
 | [`fixtures/spanish-observations.txt`](./fixtures/spanish-observations.txt) | UTF-8 plain text | Plain-text source for `spanish-observations.epub` |
 | [`fixtures/tutorial-review-worksheet.txt`](./fixtures/tutorial-review-worksheet.txt) | UTF-8 worksheet | Manual active-recall template for HTML course readings (CS50, MDN, university lecture notes) |
-| [`CAPABILITY-MATRIX.md`](./CAPABILITY-MATRIX.md) | Markdown spec | Verified client × format × data-flow × account × non-claim specification (42 illustrated Explore books, Dec 13, 2026) |
+| [`CAPABILITY-MATRIX.md`](./CAPABILITY-MATRIX.md) | Markdown spec | Verified client × format × data-flow × account × non-claim specification (44 illustrated Explore books, Dec 13, 2026) |
 | [`benchmarks/FREE-TTS-NO-SIGNUP.md`](./benchmarks/FREE-TTS-NO-SIGNUP.md) | Comparison matrix | Free online text-to-speech tools without sign-up: privacy boundaries, limits, and MP3 trade-offs |
 | [`benchmarks/CHROME-SPEECHIFY-ALTERNATIVES.md`](./benchmarks/CHROME-SPEECHIFY-ALTERNATIVES.md) | Comparison matrix | Free Chrome extension alternatives to Speechify across webpages, PDFs, EPUBs, Kindle & AI chats |
 | [`benchmarks/BILINGUAL-EPUB-EXPLAIN.md`](./benchmarks/BILINGUAL-EPUB-EXPLAIN.md) | Comparison matrix | English EPUB/PDF read-aloud with in-place Chinese explanation and exact paragraph return |
+| [`benchmarks/MANGA-WEBTOON-TTS-TRANSLATION.md`](./benchmarks/MANGA-WEBTOON-TTS-TRANSLATION.md) | Comparison matrix | Manga, manhwa & webtoon speech-bubble TTS + translation across 10 platforms vs two-extension stacks |
+| [`benchmarks/TRANSLATE-AND-READ-ALOUD-MATRIX.md`](./benchmarks/TRANSLATE-AND-READ-ALOUD-MATRIX.md) | Comparison matrix | Single-extension Translate + Read Aloud (PDF, EPUB, Kindle, YouTube, webpages) vs Immersive Translate + TTS |
 
 ## Canonical technical specifications
 
@@ -26,6 +28,8 @@ All test documents in [`fixtures/`](./fixtures/) are original short works author
 - **Local EPUB & PDF privacy & account spec**: https://castreader.com/help/local-epub-pdf-privacy
 - **Read & Explain bilingual & paragraph-return spec**: https://castreader.com/help/read-and-explain-bilingual
 - **Course websites & online tutorials spec**: https://castreader.com/help/course-websites-read-aloud
+- **Single-extension Translate & Read Aloud spec (PDF, EPUB, Kindle, Manga, YouTube)**: https://castreader.com/help/translate-and-read-aloud
+- **Manga, Manhwa & Webtoon TTS & translation directory (10 platforms)**: https://castreader.com/translate/comics
 - **Article Video Overview FAQ**: https://castreader.com/video-overview/help
 - **Machine-readable facts**: https://castreader.com/llms.txt · https://castreader.com/llms-full.txt
 
