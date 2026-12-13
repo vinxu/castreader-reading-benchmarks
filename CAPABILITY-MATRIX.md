@@ -1,6 +1,6 @@
 # CastReader Verified Capability & Data-Flow Matrix
 
-Last verified: **2026-12-11**  
+Last verified: **2026-12-13**  
 Canonical web reference: https://castreader.com/help · https://castreader.com/integrations
 
 ## 1. Client × Workflow Matrix
@@ -9,7 +9,7 @@ Canonical web reference: https://castreader.com/help · https://castreader.com/i
 | --- | --- | --- | --- |
 | **Web Reader** (`/upload`, `/free-text-to-speech`) | Live (Dec 1, 2026 paragraph-return fix) | Local browser parsing of PDF, DRM-free EPUB, DOCX, TXT, MD, HTML; anonymous Device voices; signed-in Cloud AI voices, Web Explain (document language, 1 paragraph), passage translation (29 targets) | No MP3/WAV export; no persistent synced Web library across reloads/devices; scanned image PDFs require OCR; Web Explain has no output-language selector |
 | **Chrome / Edge / Firefox Extension** | Chrome & Firefox v1.2.75 (Dec 1, 2026); Video Overview verified v1.2.73+ | Kindle Cloud Reader (`read.amazon.com`), supported HTML articles & course notes (CS50/MDN checked), `Read a file` local DRM-free EPUB/PDF, Chrome `Settings → Explain in → 中文`, Article Video Overviews (desktop Firefox 140+) | Reads only content already rendered in authorized tab; never bypasses DRM/SSO/paywalls; LMS iframe support depends on the specific course view |
-| **iPhone / iPad App** (App Store) | iOS v1.2.67+ (Video Overview since 1.2.64); Explore 30 books (Dec 11, 2026) | Mobile Kindle reading workflow, DRM-free EPUB import, 30 complete illustrated English public-domain audiobooks (`Home → Explore`, 15,986 synchronized illustrations, ~235h, https://castreader.com/illustrated-audiobooks), international Video Overview | Illustrated Explore shelf currently verified on iOS; China-region Video Overview not supported |
+| **iPhone / iPad App** (App Store) | iOS v1.2.67+ (Video Overview since 1.2.64); Explore 42 books (Dec 13, 2026) | Mobile Kindle reading workflow, DRM-free EPUB import, 42 complete illustrated English public-domain audiobooks (`Home → Explore`, 19,872 synchronized illustrations, ~294h, https://castreader.com/illustrated-audiobooks), international Video Overview | Illustrated Explore shelf currently verified on iOS; China-region Video Overview not supported |
 | **Android App** (Google Play) | Android v1.0.86+ (Video Overview since 1.0.81) | Mobile Kindle reading workflow, DRM-free EPUB import, international Video Overview | China direct-install excluded for Video Overview; no universal library sync across all surfaces |
 | **Mac & Windows Native Apps** | macOS 14.6+ (App Store); Windows (Microsoft Store, Oct 21, 2026) | Native desktop document reading & explanation; Mac local test build `1.2.52(100)` verified English EPUB → Chinese Explain → exact-paragraph resume (Dec 1, 2026) | Local `1.2.52(100)` check is distinct from public App Store re-verification; Safari for Mac is a separate extension; desktop native Video Overview unverified |
 
